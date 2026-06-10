@@ -1,0 +1,6 @@
+{
+  "name": "Real-time Socket.io Chat",
+  "description": "A feature-rich real-time chat application built with React, Node.js, Express, and Socket.io, featuring channel creation, active presence, typing indicators, shared interactive polls, and an embedded study and presentation guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
